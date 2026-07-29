@@ -13,6 +13,7 @@ function createPolicyAttachBuildRoute(options = {}) {
       return accountIdResult.response;
     }
 
+    
     const createdAtDate = toDate(now());
     const timestamp = createdAtDate.getTime();
     const policyId = policyIdResult.value;

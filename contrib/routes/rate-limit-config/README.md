@@ -33,6 +33,8 @@ Example response (`200`):
 
 ### `GET /rate-limits/:endpointName`
 
+<br />
+
 Returns the current configuration for the endpoint. If the endpoint has not
 been configured yet, the route returns a deterministic default limit of `100`.
 
@@ -84,3 +86,4 @@ node --test contrib/routes/rate-limit-config/route.test.js
 - Unknown endpoints return the deterministic default configuration.
 - Configured endpoints return the last custom value stored in memory.
 - Invalid payloads return descriptive `400` responses.
+

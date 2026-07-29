@@ -5,6 +5,7 @@ function createRateLimitConfigRoute(options = {}) {
   const defaultLimit = options.defaultLimit ?? DEFAULT_LIMIT;
   const configurations = new Map();
 
+  
   function setRateLimit(body = {}) {
     const endpointNameResult = validateEndpointName(body.endpointName);
     if (!endpointNameResult.ok) {

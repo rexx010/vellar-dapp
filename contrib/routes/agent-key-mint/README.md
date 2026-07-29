@@ -10,6 +10,8 @@ external system.
 
 ### `POST /session-keys/mint`
 
+<br />
+
 Creates a mock session key.
 
 Example request:
@@ -58,3 +60,4 @@ node --test contrib/routes/agent-key-mint/route.test.js
 - Each successful request returns a deterministic mock key id.
 - `expiresAt` is computed as `createdAt + expirySeconds`.
 - Invalid payloads return descriptive `400` errors.
+

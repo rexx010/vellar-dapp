@@ -11,6 +11,7 @@ test("rate limit route returns the deterministic default configuration", () => {
     path: "/rate-limits/listPolicies",
   });
 
+  
   assert.equal(response.statusCode, 200);
   assert.deepEqual(response.body, {
     endpoint: "listPolicies",
